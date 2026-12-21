@@ -28,6 +28,8 @@ In one real Codex desktop session (48 model calls), VacuumPrompts sent 1,390,069
 
 Installation video: https://youtu.be/IYk6TTZo6Nk
 
+Follow [VacuumPrompts on LinkedIn](https://www.linkedin.com/company/vacuumprompts/) for token-saving tips and new measurements.
+
 ## Privacy
 
 Prompts are cleaned on your PC. Only the cleaned request goes on to your AI provider. No account is needed. See the [privacy policy](https://vacuumprompts.com/privacy-policy/).
