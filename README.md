@@ -1,6 +1,6 @@
-# VacuumPrompts: AI token reducer for GitHub Copilot, Codex and ChatGPT (Windows)
+# VacuumPrompts: keep secrets out of your AI prompts (Windows)
 
-**VacuumPrompts** is a free Windows app that trims wasted tokens from the requests your AI coding tools send, and redacts API keys and passwords before they leave your PC.
+**VacuumPrompts** is a free Windows app that hides recognized API keys, passwords and personal data before your AI prompts leave your PC, and shows you what your AI tools really send.
 
 **[Download the latest release](https://github.com/vacuumprompts/vacuumprompts-releases/releases/latest)** · [Website](https://vacuumprompts.com) · [Benchmark](https://vacuumprompts.com/benchmark/) · [Guides](https://vacuumprompts.com/guides/) · [Help](https://vacuumprompts.com/help/)
 
@@ -8,16 +8,17 @@ This repository holds the release builds, release notes and the public issue tra
 
 ## What it does
 
-- **Cuts wasted tokens.** AI coding agents re-send instructions, chat history, files and tool output on every turn. VacuumPrompts removes repeats and bulky noise from each request on your PC, without changing your question or your code.
-- **Shows what your AI tool sends.** The Requests screen breaks every request into parts (instructions, history, files, logs, your prompt) with tokens and estimated cost.
-- **Protects secrets.** Recognized API keys, passwords, `.env` values and personal IDs are redacted before the request goes out.
+- **Protects secrets.** Recognized API keys, passwords, `.env` values and personal IDs are replaced with placeholders before the request goes out. Detection is not perfect, so check sensitive prompts yourself.
+- **Shows what your AI tool sends.** The Requests screen breaks captured requests into parts (instructions, history, files, logs, your prompt), with tokens and estimated cost where available.
+- **Keeps your history on your PC.** Search it, export it or delete it.
 - **Fixes prompt spelling** automatically.
+- **Can trim repeated text and filler.** This is not a proven way to lower your bill.
 
-Works with **GitHub Copilot** (VS Code), **Codex** (desktop, CLI and VS Code) and **ChatGPT** (desktop and supported browsers), on **Windows 10 and 11 (x64)**.
+Works with **GitHub Copilot** and **Claude Code** (VS Code), **Codex** (desktop, CLI and VS Code) and **ChatGPT** (desktop and supported browsers), on **Windows 10 and 11 (x64)**.
 
 ## Benchmark
 
-In one real Codex desktop session (48 model calls), VacuumPrompts sent 1,390,069 input tokens instead of 3,285,613: **58% fewer**. Most of the saving came from re-sent conversation and tool results. This is one self-measured session, not a promise for every session. [Read the full benchmark](https://vacuumprompts.com/benchmark/).
+We have not shown a reliable cost saving in side-by-side tests, and trimming sometimes cost more. An earlier version of this page said "58% fewer" tokens for one Codex session. We withdrew that figure because our side-by-side tests did not support it. [See the results and their limits](https://vacuumprompts.com/benchmark/).
 
 ## Install
 
@@ -28,7 +29,7 @@ In one real Codex desktop session (48 model calls), VacuumPrompts sent 1,390,069
 
 Installation video: https://youtu.be/IYk6TTZo6Nk
 
-Follow [VacuumPrompts on LinkedIn](https://www.linkedin.com/company/vacuumprompts/) for token-saving tips and new measurements.
+Follow [VacuumPrompts on LinkedIn](https://www.linkedin.com/company/vacuumprompts/) for privacy tips and new test results.
 
 ## Privacy
 
